@@ -221,6 +221,17 @@ body {
     font-size: 1.25em;
 }
 
+.menu .dropdown .dropdown-divider {
+    height: 2px;
+    width: 70%;
+    max-width: 220px;
+    background: rgba(255,255,255,0.75);
+    margin: 0.4rem auto;
+    border-radius: 2px;
+    pointer-events: none;
+    user-select: none;
+}
+
 .menu .dropdown li a:hover {
     background: transparent;
 }
@@ -362,10 +373,4 @@ h2 {
     .footer a, .footer a:visited {
         font-size: 0.85rem;
     }
-
-@media (max-width: 500px) {
-    .menu .dropdown {
-        min-width: 0px;
-    }
-}
 }
