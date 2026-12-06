@@ -340,7 +340,8 @@ applyFilters();
         'dragonflight': 'Dragonflight',
         'the_war_within': 'The War Within',
         'dire_diets': 'Dire Diets',
-        'hunting_heroes': 'Hunting Heroes'
+        'hunting_heroes': 'Hunting Heroes',
+        'legion_in_the_lodge': 'Legion in the Lodge'
     };
 
     // Légendes d'extensions
@@ -350,7 +351,8 @@ applyFilters();
         'dragonflight': 'Available in the minor expansion "Dragonflight"',
         'the_war_within': 'Available in the minor expansion "The War Within"',
         'dire_diets': 'Available in the major expansion "Dire Diets"',
-        'hunting_heroes': 'Available in the major expansion "Hunting Heroes"'
+        'hunting_heroes': 'Available in the major expansion "Hunting Heroes"',
+        'legion_in_the_lodge': 'Available in the major expansion "Legion in the Lodge"'
     };
 
     // Génère une légende d'extension à partir du nom de l'extension, en utilisant les légendes prédéfinies si disponibles

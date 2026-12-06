@@ -239,7 +239,7 @@ button.button-download {
     padding: 0 2px;
 }
 
-.icons-row {
+.champions-row {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     gap: 10px;
@@ -248,7 +248,16 @@ button.button-download {
     justify-items: center;
 }
 
-.icons-row .icon-img {
+.demons-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin: 8px 0;
+    align-items: center;
+    justify-items: center;
+}
+
+.champions-row .icon-img, .demons-row .icon-img {
     width: 48px;
     height: 48px;
     object-fit: contain;
@@ -278,6 +287,26 @@ button.button-download {
     background: rgba(0,0,0,0.85);
     box-shadow: 0 6px 18px rgba(0,0,0,0.6);
     display: block;
+}
+
+.familier-type {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 2rem;
+    margin: 0 0; 
+}
+
+.type-item {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+}
+
+.type-text {
+    font-size: 0.75rem !important; 
+    color: #fff; 
+    margin-top: 0rem;
 }
 
 @media (max-width: 600px){
@@ -331,7 +360,7 @@ button.button-download {
         max-height: 260px; 
         margin: 0.5rem auto;
     }
-    
+
     .champion-image {
         width: 40vw;
         height: auto; 
