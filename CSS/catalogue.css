@@ -309,6 +309,45 @@
     opacity: 1;
 }
 
+.achievement-notification {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 1100;
+    width: min(22rem, calc(100vw - 3rem));
+    padding: 1rem 1.25rem;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.55);
+    border: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Lifecraft';
+    text-align: center;
+    opacity: 0;
+    transition: opacity 500ms ease;
+}
+
+.achievement-notification.visible {
+    opacity: 1;
+}
+
+.achievement-notification-title {
+    margin: 0 0 0.35rem;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.achievement-notification-description {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .achievement-notification {
+        transition: none;
+    }
+}
+
 .catalogue-card { cursor: zoom-in; }
 
 .card-wrapper {

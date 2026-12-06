@@ -219,7 +219,8 @@ const extraKeywords = {
     'bear': 'trap',
     'fox': 'aspect',
     'rodent': 'bite sting',
-    'lesser_dragonkin': 'affinity'
+    'lesser_dragonkin': 'affinity',
+    'darkglare' : 'sigil',
 };
 
 // Bouton "Recherche"
@@ -380,6 +381,11 @@ applyFilters();
         let audio = calineAudio.get(img);
         if (!audio) {
             audio = new Audio('./Sons/CalineEN.mp3');
+            audio.addEventListener('ended', () => {
+                document.dispatchEvent(new CustomEvent('achievement:unlock', {
+                    detail: { id: 'caline' }
+                }));
+            });            
             calineAudio.set(img, audio);
         }
 
