@@ -68,7 +68,7 @@ button.button-rules {
     padding-top: 6.6rem;
 }
 
-.familier-section h2 {
+.familier-section h1 {
     position: absolute;
     left: 1.5rem;
     top: 1.75rem;
@@ -157,7 +157,7 @@ button.button-rules {
     padding: 1rem;
     padding-top: 6.6rem;
 }
-.arme-section h2 {
+.arme-section h1 {
     position: absolute;
     right: 1.5rem;
     top: 1.75rem;
@@ -217,7 +217,7 @@ button.button-rules {
     padding-top: 6.6rem;
 }
 
-.sort-section h2 {
+.sort-section h1 {
     position: absolute;
     left: 1.5rem;
     top: 1.75rem;
@@ -295,7 +295,7 @@ button.button-rules {
         margin-right: 0;
     }
 
-    .familier-section h2, .arme-section h2, .sort-section h2 {
+    .familier-section h1, .arme-section h1, .sort-section h1 {
         position: static;
         left: auto;
         right: auto;
