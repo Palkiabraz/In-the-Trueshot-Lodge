@@ -239,6 +239,15 @@ button.button-download {
     padding: 0 2px;
 }
 
+.nourriture-row {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin: 8px 0;
+    align-items: center;
+    justify-items: center;
+}
+
 .champions-row {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -317,7 +326,7 @@ button.button-download {
     }
 
     .extension-title {
-        font-size: 28px;
+        font-size: 30px;
     }
 
     .extension-description, .extension-note {
