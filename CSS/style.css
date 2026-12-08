@@ -30,7 +30,7 @@ button, button *, a, a *, input, input *, textarea, textarea *, .catalogue-card,
 body {
     display: flex;
     flex-direction: column;
-    background-image: url('../Images/Fond.jpg');
+    background-image: url('../Images/Fond.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -111,25 +111,6 @@ body {
 }
 
 .flag-btn:hover img {
-    transform: scale(1.15);
-}
-
-.bg-toggle{
-    background: transparent;
-    border: none;
-    padding: 0.25rem;
-    cursor: pointer;
-}
-
-.bg-toggle img{
-    height: 48px;
-    display: block;
-    transition: transform 0.3s; 
-    border: 1px solid #fff;
-    box-sizing: border-box;
-}
-
-.bg-toggle:hover img, .bg-toggle:focus img{
     transform: scale(1.15);
 }
 
@@ -341,14 +322,8 @@ h2 {
         width: auto;
     }
 
-    body:not(.index) .bg-toggle img {
-        height: 36px;
-        width: auto;
-    }
-
     .header-controls {
         display: flex;
-        flex-direction: column;
         align-items: flex-end;  
         gap: 0.25rem;
     }
@@ -358,11 +333,6 @@ h2 {
     }
 
     .flag-btn img {
-        height: 36px;
-        width: auto;
-    }
-
-    .bg-toggle img {
         height: 36px;
         width: auto;
     }
