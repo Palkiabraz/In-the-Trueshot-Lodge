@@ -19,6 +19,14 @@
         notification.setAttribute('role', 'status');
         notification.setAttribute('aria-live', 'polite');
 
+        const trophy = document.createElement('img');
+        trophy.className = 'achievement-notification-trophy';
+        trophy.src = './Images/Trophee.png';
+        trophy.alt = '';
+
+        const content = document.createElement('div');
+        content.className = 'achievement-notification-content';
+
         const title = document.createElement('p');
         title.className = 'achievement-notification-title';
         title.textContent = 'Achievement get';
@@ -27,7 +35,8 @@
         details.className = 'achievement-notification-description';
         details.textContent = description;
 
-        notification.append(title, details);
+        content.append(title, details);
+        notification.append(trophy, content);
         document.body.appendChild(notification);
         requestAnimationFrame(() => {
             requestAnimationFrame(() => notification.classList.add('visible'));
