@@ -9,5 +9,7 @@
 <ins>November 15th 2026 :</ins> Release of the "The War Within" minor expansion<br>
 <ins>December 6th 2026 :</ins> Release of the "Legion in the Lodge" major expansion<br>
 
+<ins>Note :</ins> All JavaScript programming was carried out by GitHub Copilot<br>
+
 *Will you be able to find the secret hidden within the Trueshot Lodge ?* <br>
 *<ins>Hint :</ins> You must wait ...*
